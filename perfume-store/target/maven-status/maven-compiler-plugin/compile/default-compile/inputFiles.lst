@@ -1,0 +1,14 @@
+/workspace/perfume-store/src/main/java/com/perfume/config/Database.java
+/workspace/perfume-store/src/main/java/com/perfume/dao/BaseDAO.java
+/workspace/perfume-store/src/main/java/com/perfume/dao/ProductDAO.java
+/workspace/perfume-store/src/main/java/com/perfume/dao/UserDAO.java
+/workspace/perfume-store/src/main/java/com/perfume/model/CartItem.java
+/workspace/perfume-store/src/main/java/com/perfume/model/Category.java
+/workspace/perfume-store/src/main/java/com/perfume/model/Order.java
+/workspace/perfume-store/src/main/java/com/perfume/model/Product.java
+/workspace/perfume-store/src/main/java/com/perfume/model/Review.java
+/workspace/perfume-store/src/main/java/com/perfume/model/User.java
+/workspace/perfume-store/src/main/java/com/perfume/util/MailUtil.java
+/workspace/perfume-store/src/main/java/com/perfume/util/PasswordUtil.java
+/workspace/perfume-store/src/main/java/com/perfume/web/HomeServlet.java
+/workspace/perfume-store/src/main/java/com/perfume/web/filters/EncodingFilter.java
